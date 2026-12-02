@@ -381,8 +381,8 @@ tags: ["research"]
 <div class="notion-spacer" aria-hidden="true"></div>
 
 ---
-<details markdown="1">
-## <summary>기타 후기</summary>
+## <details markdown="1">
+<summary>기타 후기</summary>
 세션 요약과 후기는 끝났고… 이제 나머지 후기들을 짧게 적어보겠다.
 
 나머지 후기는 뭐… 체험 부스도 돌아보고~ 키링 가챠도 뽑았다~ 라는 내용이다!
