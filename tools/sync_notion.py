@@ -279,7 +279,7 @@ def render_blocks(blocks, token, page_id, notes, used, dry_run, depth=0):
         list_kind = None
         if kind == "paragraph":
             output.append(inline(rich, notes, used) if rich else '<div class="notion-spacer" aria-hidden="true"></div>')
-        elif kind in {"heading_1", "heading_2", "heading_3"}:
+        elif kind in {"heading_1", "heading_2", "heading_3", "heading_4"}:
             output.append("#" * int(kind[-1]) + " " + inline(rich, notes, used))
         elif kind == "quote":
             output.append("> " + inline(rich, notes, used).replace("\n", "\n> "))
