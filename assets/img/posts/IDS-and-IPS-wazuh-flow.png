@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title desc">
+  <title id="title">Wazuh의 간단한 동작 구조</title>
+  <desc id="desc">호스트의 로그와 파일 변경을 에이전트가 수집해 Wazuh 서버의 규칙 분석으로 보낸다. 경고를 생성하고 설정된 경우 Active Response를 실행한다.</desc>
+  <rect x="1" y="1" width="958" height="228" rx="18" fill="#fbfbfb" stroke="#dedede"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="32" y="54" width="180" height="82" rx="12" fill="#f9eae8"/><text x="122" y="91" font-size="21" fill="#b83b30">호스트 이벤트</text><text x="122" y="117" font-size="15" fill="#555">로그·파일 변경</text>
+    <rect x="269" y="54" width="180" height="82" rx="12" fill="#e8eefa"/><text x="359" y="91" font-size="21" fill="#315bd3">Wazuh 에이전트</text><text x="359" y="117" font-size="15" fill="#555">이벤트 수집</text>
+    <rect x="506" y="54" width="180" height="82" rx="12" fill="#e9f4ec"/><text x="596" y="91" font-size="21" fill="#20824e">Wazuh 서버</text><text x="596" y="117" font-size="15" fill="#555">규칙 분석</text>
+    <rect x="743" y="54" width="185" height="82" rx="12" fill="#f3edf9"/><text x="835" y="91" font-size="21" fill="#7b49a4">경고·자동 대응</text><text x="835" y="117" font-size="15" fill="#555">설정 시 조치 실행</text>
+  </g>
+  <g stroke="#888" stroke-width="2.5" fill="none" marker-end="url(#a)"><path d="M212 95 H259"/><path d="M449 95 H496"/><path d="M686 95 H733"/></g>
+  <path d="M28 166 H932" stroke="#dedede"/>
+  <text x="33" y="195" font-family="Arial, sans-serif" font-size="17" fill="#444">탐지 규칙과 대응 스크립트를 연결한 경우에만 자동 조치 실행</text>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#888"/></marker></defs>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title desc">
+  <title id="title">Snort의 간단한 동작 구조</title>
+  <desc id="desc">네트워크 패킷을 DAQ가 받아 Snort의 규칙 검사로 전달한다. 규칙과 실행 모드에 따라 경고를 남기거나 인라인에서 패킷을 차단한다.</desc>
+  <rect x="1" y="1" width="958" height="228" rx="18" fill="#fbfbfb" stroke="#dedede"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="32" y="54" width="180" height="82" rx="12" fill="#f9eae8"/><text x="122" y="91" font-size="21" fill="#b83b30">네트워크 패킷</text><text x="122" y="117" font-size="15" fill="#555">검사할 트래픽</text>
+    <rect x="269" y="54" width="180" height="82" rx="12" fill="#e8eefa"/><text x="359" y="91" font-size="21" fill="#315bd3">DAQ</text><text x="359" y="117" font-size="15" fill="#555">패킷 수집·전달</text>
+    <rect x="506" y="54" width="180" height="82" rx="12" fill="#e9f4ec"/><text x="596" y="91" font-size="21" fill="#20824e">Snort 규칙</text><text x="596" y="117" font-size="15" fill="#555">조건 비교</text>
+    <rect x="743" y="54" width="185" height="82" rx="12" fill="#f3edf9"/><text x="835" y="91" font-size="21" fill="#7b49a4">경고 또는 차단</text><text x="835" y="117" font-size="15" fill="#555">모드·규칙에 따름</text>
+  </g>
+  <g stroke="#888" stroke-width="2.5" fill="none" marker-end="url(#a)"><path d="M212 95 H259"/><path d="M449 95 H496"/><path d="M686 95 H733"/></g>
+  <path d="M28 166 H932" stroke="#dedede"/>
+  <text x="33" y="195" font-family="Arial, sans-serif" font-size="17" fill="#444">수동 IDS: 경고 기록  ·  인라인 IPS: 차단 규칙이 일치한 패킷 처리</text>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#888"/></marker></defs>
+</svg>
