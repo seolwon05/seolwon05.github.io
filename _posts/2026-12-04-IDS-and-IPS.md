@@ -22,7 +22,7 @@ IDS와 IPS가 무엇인지, 둘은 어떻게 다르게 동작하는지 알아보
 
    - IDS(Intrusion Detection System)란?
 
-   - IPS((Intrusion Prevention System)란?
+   - IPS(Intrusion Prevention System)란?
 
    - IDS/IPS는 어떨 때 사용하는가?
 
