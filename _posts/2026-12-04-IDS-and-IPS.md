@@ -101,7 +101,7 @@ NIST는 침입 방지를 **침입 탐지를 수행하고, 탐지된 사건을 �
 4. **조치** — IDS는 경고·로그를 남기고, IPS는 설정에 따라 허용·차단·거부 등의 조치를 취한다.
 5. **검토·조정** — 담당자가 경고와 차단 결과를 확인하고 규칙을 보완한다.
 
-![동작 과정 다이어그램](/assets/img/posts/IDS-and-IPS_Explanation_1.png)
+![동작 과정 다이어그램](/assets/img/posts/IDS-and-IPS-Explanation_1.png)
 
 위 그림은 **배치 차이**를 간략히 나타낸 것이다. 실제 환경에서는 같은 탐지 엔진도 수동 IDS 모드와 인라인 IPS 모드로 실행할 수 있다. 예를 들어 Snort와 Suricata가 그렇다.
 
