@@ -19,6 +19,8 @@ tags: [research, paper-review, phishing, password-manager]
 ## 논문 요약
 비밀번호 관리자는 저장된 비밀번호를 해당 사이트에서만 자동 완성하기 때문에 가짜 사이트를 알아차리는 단서가 될 수 있다. 하지만 이 논문은 **가짜 사이트가 비밀번호 관리자 확장 프로그램의 잠금 해제 화면을 흉내 낼 때** 사용자가 어떻게 행동하는지 살펴본다.
 
+<br>
+
 <aside class="case-callout" markdown="1">
 
 <p class="case-callout-title">목차</p>
@@ -56,8 +58,6 @@ tags: [research, paper-review, phishing, password-manager]
 
 ### 2-1. 비밀번호 관리자는 무엇을 하는가?
 
-<br>
-
 **Password Manager(PM, 비밀번호 관리자)**는 사이트별 비밀번호를 저장하고 로그인할 때 입력을 돕는 도구다. 여러 비밀번호를 보관하는 저장소를 열기 위해 **마스터 비밀번호**를 사용하는 제품도 있다. 이 논문에서 다루는 것은 브라우저에 설치하는 확장 프로그램 형태의 비밀번호 관리자다.
 
 예를 들어 가짜 로그인 사이트에 들어갔을 때, 비밀번호 관리자가 원래 사이트의 비밀번호를 자동 완성하지 않는다면 주소를 다시 확인할 계기가 된다. 그러나 사용자가 비밀번호 관리자 **자체**의 잠금 해제 화면이라고 믿고 마스터 비밀번호를 입력한다면 이야기가 달라진다.
@@ -66,19 +66,33 @@ tags: [research, paper-review, phishing, password-manager]
 
 ### 2-2. 브라우저 화면은 누가 그리는가?
 
-<br>
-
 브라우저의 주소창과 확장 프로그램 아이콘이 있는 윗부분은 브라우저가 관리한다. 반면 그 아래 웹페이지 내용은 방문한 사이트가 그린다. 방문한 사이트가 마음대로 바꿀 수 있는 영역을 **뷰포트(viewport)**라고 한다.
 
 비밀번호 관리자 확장 프로그램은 로그인 입력칸 주변에 아이콘을 표시하거나, 잠겨 있을 때 잠금 해제 화면을 보여준다. 사용자는 이 화면을 평소 비밀번호 관리자의 일부로 받아들일 수 있다. 하지만 아이콘이나 팝업처럼 보이는 모양이 웹페이지 영역에도 놓일 수 있다면, **모양만으로는 누가 그린 화면인지 판단하기 어렵다.**
 
-![논문 PDF 4페이지의 Figure 1-1: Common UI elements of password manager browser extensions 이미지](assets/img/posts/password_manager_Explanation_1.png)
-![논문 PDF 4페이지의 Figure 1-2: Common UI elements of password manager browser extensions 이미지](assets/img/posts/password_manager_Explanation_2.png)
+<div class="post-image-pair">
+  <figure>
+    <img src="assets/img/posts/password_manager_Explanation_1.png" alt="" loading="lazy">
+    <figcaption>Figure 1-1: Common UI elements of password manager browser extensions</figcaption>
+  </figure>
+  <figure>
+    <img src="assets/img/posts/password_manager_Explanation_2.png" alt="" loading="lazy">
+    <figcaption>Figure 1-2: Common UI elements of password manager browser extensions</figcaption>
+  </figure>
+</div>
 
 Figure 1은 입력칸 주변 아이콘, 브라우저 확장 프로그램 팝업 등 사용자가 평소 보는 화면 요소를 보여준다. 이 모습을 먼저 알아야 뒤에서 어떤 부분을 흉내 냈는지 이해하기 쉽다.
 
-![논문 PDF 5페이지의 Figure 2-1: Password manager logins in a browser popup page and an application window 이미지](assets/img/posts/password_manager_Explanation_3.png)
-![논문 PDF 5페이지의 Figure 2-2: Password manager logins in a browser popup page and an application window 이미지](assets/img/posts/password_manager_Explanation_4.png)
+<div class="post-image-pair">
+  <figure>
+    <img src="assets/img/posts/password_manager_Explanation_3.png" alt="" loading="lazy">
+    <figcaption>Figure 2-1: Password manager logins in a browser popup page and an application window</figcaption>
+  </figure>
+  <figure>
+    <img src="assets/img/posts/password_manager_Explanation_4.png" alt="" loading="lazy">
+    <figcaption>Figure 2-2: Password manager logins in a browser popup page and an application window</figcaption>
+  </figure>
+</div>
 
 Figure 2는 잠금 해제 화면이 브라우저의 새 페이지나 별도 창으로 나타나는 경우다. 화면이 나타나는 위치가 제품마다 다르다는 점을 보여준다.
 
@@ -87,8 +101,6 @@ Figure 2는 잠금 해제 화면이 브라우저의 새 페이지나 별도 창�
 <br>
 
 ## 3. 공격의 핵심 아이디어
-
-<br>
 
 이 논문의 공격은 사용자를 비밀번호 관리자 홈페이지로 바로 데려가지 않는다. 먼저 사용자가 익숙한 서비스에 로그인해야 할 것처럼 만든다. 사용자가 저장된 비밀번호를 꺼내려는 시점에, 웹페이지 안에서 **잠긴 비밀번호 관리자 확장 프로그램처럼 보이는 화면**을 보여준다.
 
@@ -101,7 +113,10 @@ Figure 2는 잠금 해제 화면이 브라우저의 새 페이지나 별도 창�
 
 이 공격에서 웹사이트는 실제 확장 프로그램의 화면을 제어하지 않는다. 사용자가 보는 페이지 안에 비슷한 화면을 표시한다. **비밀번호 관리자의 암호화가 깨진 것이 아니라, 화면의 출처를 혼동하게 만드는 피싱**이다. 논문은 Bitwarden, 1Password, LastPass, Dashlane을 대상으로 살펴봤다.
 
-![논문 PDF 6페이지의 Figure 3: Forged and real extension popups for 1Password 이미지](assets/img/posts/password_manager_Explanation_5.png)
+<figure>
+  <img src="assets/img/posts/password_manager_Explanation_5.png" alt="" loading="lazy">
+  <figcaption>Figure 3: Forged and real extension popups for 1Password</figcaption>
+</figure>
 
 Figure 3의 가짜 화면과 진짜 화면을 비교하면 차이가 아예 없는 것은 아니다. 가짜 화면에는 사용자 프로필 사진이 없고, 브라우저 윗부분과 겹치는 방식도 다르다. 그런데 실제 사용자가 이런 차이를 보고 입력을 멈추는지는 별도의 문제다.
 
@@ -112,8 +127,6 @@ Figure 3의 가짜 화면과 진짜 화면을 비교하면 차이가 아예 없�
 <br>
 
 ### 4-1. 실험 방법
-
-<br>
 
 연구진은 대학 구성원을 대상으로 피싱 모의 실험을 했다. 대학의 통합 로그인 화면을 닮은 페이지로 안내하고, 대상 확장 프로그램을 쓰는 방문자에게 비밀번호 관리자 화면을 모방한 UI를 보여줬다. 방문자가 어느 화면과 상호작용했는지 관찰하고, 이후 안내와 선택형 설문을 진행했다.
 
@@ -133,8 +146,6 @@ Figure 3의 가짜 화면과 진짜 화면을 비교하면 차이가 아예 없�
 
 ### 4-2. 결과: 31.25%는 무엇을 뜻할까?
 
-<br>
-
 대상 비밀번호 관리자 사용자 448명 중 140명이 모방 화면에 마스터 비밀번호를 입력한 것으로 판정됐다. **31.25%는 전체 메일 수신자 중 비율이 아니라, 확장 프로그램이 감지된 448명 중 비율**이다.
 
 | 비밀번호 관리자 | 마스터 비밀번호 입력 판정 | 비율 |
@@ -145,7 +156,10 @@ Figure 3의 가짜 화면과 진짜 화면을 비교하면 차이가 아예 없�
 | Dashlane | 20/34명 | 58.82% |
 | 전체 | **140/448명** | **31.25%** |
 
-![논문 PDF 9페이지의 Table 2: Performance of participants that used a supported password manager 표 이미지](assets/img/posts/password_manager_Explanation_6.png)
+<figure>
+  <img src="assets/img/posts/password_manager_Explanation_6.png" alt="" loading="lazy">
+  <figcaption>Table 2: Performance of participants that used a supported password manager</figcaption>
+</figure>
 
 Table 2에는 마스터 비밀번호를 입력한 경우와 대학 통합 로그인 비밀번호를 입력한 경우가 함께 나온다. 위의 표는 그중 마스터 비밀번호 입력 결과만 추려 정리한 것이다.
 
@@ -157,8 +171,6 @@ Table 2에는 마스터 비밀번호를 입력한 경우와 대학 통합 로그
 
 ## 5. 연구의 한계
 
-<br>
-
 실험은 한 대학에서 이뤄졌고 참여자도 학생 비중이 높았다. 모바일 환경은 대상에서 제외됐다. 실험에 사용한 로그인 페이지는 대학 통합 로그인 화면이었는데, 자주 쓰는 비밀번호라면 관리자를 열지 않고 직접 입력할 수 있다. 다른 서비스나 다른 사용자 집단에서도 같은 비율이 나올지는 알 수 없다.
 
 또한 비밀번호를 저장하지 않고 입력 메타데이터로 판정했으므로 실제 마스터 비밀번호가 정확히 입력됐는지를 하나하나 검증한 결과는 아니다. **이 연구가 보여준 것은 네 가지 확장 프로그램의 UI를 모방했을 때 상당수 사용자가 입력을 시도했다는 사실**이다. 모든 비밀번호 관리자나 모든 피싱 상황의 성공률을 제시한 것은 아니다.
@@ -168,8 +180,6 @@ Table 2에는 마스터 비밀번호를 입력한 경우와 대학 통합 로그
 <br>
 
 ## 6. 느낀 점과 앞으로 할 것
-
-<br>
 
 처음에는 ‘비밀번호 관리자가 있으면 가짜 사이트에서 자동 완성이 안 되니 괜찮다’고 생각했다. 이 논문을 읽고 **자동 완성이 제공하는 보호와 사용자가 화면의 출처를 믿는 문제는 구분해야 한다**는 것을 배웠다. 보안 도구가 올바르게 동작해도 사용자가 도구를 여는 과정에서 다른 공격면이 생길 수 있다.
 
@@ -182,8 +192,6 @@ Table 2에는 마스터 비밀번호를 입력한 경우와 대학 통합 로그
 <br>
 
 ## 참고 페이지
-
-<br>
 
 - Claudio Anliker, Daniele Lain, Srdjan Čapkun, [*Phishing Attacks against Password Manager Browser Extensions*](https://www.usenix.org/conference/usenixsecurity25/presentation/anliker), USENIX Security 2025.
 - [공개 논문 PDF](https://www.usenix.org/system/files/usenixsecurity25-anliker.pdf). 본문의 인원과 비율은 논문 Section 6, Table 2를 기준으로 정리했다.
