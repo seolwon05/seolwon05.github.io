@@ -73,13 +73,12 @@ tags: [research, paper-review, phishing, password-manager]
 <div class="post-image-pair">
   <figure>
     <img src="assets/img/posts/password_manager_Explanation_1.png" alt="" loading="lazy">
-    <figcaption>Figure 1-1: Common UI elements of password manager browser extensions</figcaption>
   </figure>
   <figure>
     <img src="assets/img/posts/password_manager_Explanation_2.png" alt="" loading="lazy">
-    <figcaption>Figure 1-2: Common UI elements of password manager browser extensions</figcaption>
   </figure>
 </div>
+*Figure 1-1: Common UI elements of password manager browser extensions*
 
 Figure 1은 입력칸 주변 아이콘, 브라우저 확장 프로그램 팝업 등 사용자가 평소 보는 화면 요소를 보여준다. 이 모습을 먼저 알아야 뒤에서 어떤 부분을 흉내 냈는지 이해하기 쉽다.
 
