@@ -1,14 +1,14 @@
 ---
 title: "[논문 리뷰] Phishing Attacks against Password Manager Browser Extensions(USENIX Security 2025)"
 date: 2026-12-07 14:00:00 +0900
-description: "관심 분야 논문 리뷰하기"
+description: "비밀번호 관리자 브라우저 확장 프로그램 피싱에 대해 알아보기"
 # thumbnail: "/assets/img/posts/대표-이미지.jpg"
 categories:
   - "Research & Conference"
 tags: [research, paper-review, phishing, password-manager]
 ---
 
-# 비밀번호 관리자 브라우저 확장 프로그램 피싱에 대해 알아보자
+# 서론
 
 <br>
 
@@ -16,7 +16,7 @@ tags: [research, paper-review, phishing, password-manager]
 
 <br>
 
-## 비밀번호 관리자 브라우저 확장 프로그램 피싱에 대해 알아보자
+## 논문 요약
 비밀번호 관리자는 저장된 비밀번호를 해당 사이트에서만 자동 완성하기 때문에 가짜 사이트를 알아차리는 단서가 될 수 있다. 하지만 이 논문은 **가짜 사이트가 비밀번호 관리자 확장 프로그램의 잠금 해제 화면을 흉내 낼 때** 사용자가 어떻게 행동하는지 살펴본다.
 
 <aside class="case-callout" markdown="1">
