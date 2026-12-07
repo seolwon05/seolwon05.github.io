@@ -41,6 +41,27 @@
 
 `description`은 선택 사항입니다. 글 상세의 보고서 제목 아래에 표시됩니다. `layout`은 적지 않아도 기본값인 `case-report`가 적용됩니다. 본문의 첫 번째 `# 제목`은 기존 글과 같은 형식이며, 파일 맨 위의 `title`이 보고서 제목으로 표시됩니다.
 
+## 본문 사진 두 장을 가로로 배치하기
+
+**Notion에서 게시하는 경우:** 코드 블록에 HTML을 입력하면 웹페이지에도 코드로 표시됩니다. 사진 두 장을 **Notion 이미지 블록으로 연속해서** 넣으세요. 각 이미지 블록의 `캡션 추가`에 설명을 입력하면 사진 바로 아래 캡션으로 표시됩니다. 두 이미지 사이에 일반 문단이나 빈 문단을 넣으면 한 쌍으로 묶이지 않습니다. 동기화하면 데스크톱에서 좌우로, 좁은 화면에서는 세로로 표시됩니다.
+
+**Markdown 파일을 직접 올리는 경우:** 사진 파일 두 개를 `assets/img/posts/`에 올린 뒤, 본문에 아래 HTML을 넣으세요.
+
+```html
+<div class="post-image-pair">
+  <figure>
+    <img src="/assets/img/posts/first.png" alt="첫 번째 사진 설명" loading="lazy">
+    <figcaption>왼쪽 사진 설명</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/img/posts/second.png" alt="두 번째 사진 설명" loading="lazy">
+    <figcaption>오른쪽 사진 설명</figcaption>
+  </figure>
+</div>
+```
+
+`first.png`와 `second.png`를 실제 파일 이름으로 바꾸세요. 두 사진 아래에 하나의 설명만 넣으려면 각 `figcaption`을 지우고 `</div>` 다음에 일반 문단으로 적으면 됩니다.
+
 ## 썸네일 넣기
 
 1. 대표 이미지를 저장소의 `assets/img/posts/` 폴더에 업로드합니다. 예: `my-project-cover.jpg`.

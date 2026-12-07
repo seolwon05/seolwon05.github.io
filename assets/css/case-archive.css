@@ -247,3 +247,14 @@ code,pre,.highlight{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .notebook-intro{max-width:none;margin:1.5rem 0 0}
 .notebook-seal{position:static;flex:none;margin-top:auto;margin-left:auto;align-self:flex-end}
 @media(max-width:767px){.notebook-left h1{font-size:clamp(1.55rem,6vw,2rem);overflow-wrap:anywhere}.notebook-seal{width:58px;height:58px;margin-top:1rem;padding-top:12px;font-size:.5rem}}
+
+/* Post images and captions. */
+.dossier-body .post-figure{margin:1.5rem 0}
+.dossier-body .post-figure img{display:block;max-width:100%;height:auto;margin:0}
+.dossier-body .post-figure figcaption{font:normal .82rem/1.55 Georgia,'Noto Serif KR',serif;color:#6d5a4c;margin-top:.45rem}
+.post-image-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}
+.post-image-pair figure{margin:0;min-width:0}
+.post-image-pair img{display:block;width:100%;height:auto}
+.post-image-pair figcaption{margin-top:.5rem;font-size:.9em;text-align:left}
+.post-image-pair-caption{margin-top:.75rem;text-align:center;font-style:italic}
+@media(max-width:600px){.post-image-pair{grid-template-columns:1fr}}

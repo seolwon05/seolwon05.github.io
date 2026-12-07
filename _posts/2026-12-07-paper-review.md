@@ -72,23 +72,23 @@ tags: [research, paper-review, phishing, password-manager]
 
 <div class="post-image-pair">
   <figure>
-    <img src="assets/img/posts/password_manager_Explanation_1.png" alt="" loading="lazy">
+    <img src="/assets/img/posts/password_manager_Explanation_1.png" alt="비밀번호 관리자 확장 프로그램의 브라우저 팝업" loading="lazy">
   </figure>
   <figure>
-    <img src="assets/img/posts/password_manager_Explanation_2.png" alt="" loading="lazy">
+    <img src="/assets/img/posts/password_manager_Explanation_2.png" alt="로그인 입력칸에 표시된 비밀번호 관리자 아이콘" loading="lazy">
   </figure>
 </div>
-*Figure 1-1: Common UI elements of password manager browser extensions*
+<p class="post-image-pair-caption">Figure 1: Common UI elements of password manager browser extensions</p>
 
 Figure 1은 입력칸 주변 아이콘, 브라우저 확장 프로그램 팝업 등 사용자가 평소 보는 화면 요소를 보여준다. 이 모습을 먼저 알아야 뒤에서 어떤 부분을 흉내 냈는지 이해하기 쉽다.
 
 <div class="post-image-pair">
   <figure>
-    <img src="assets/img/posts/password_manager_Explanation_3.png" alt="" loading="lazy">
+    <img src="/assets/img/posts/password_manager_Explanation_3.png" alt="브라우저 팝업 페이지에 표시된 비밀번호 관리자 로그인 화면" loading="lazy">
     <figcaption>Figure 2-1: Password manager logins in a browser popup page and an application window</figcaption>
   </figure>
   <figure>
-    <img src="assets/img/posts/password_manager_Explanation_4.png" alt="" loading="lazy">
+    <img src="/assets/img/posts/password_manager_Explanation_4.png" alt="별도 애플리케이션 창에 표시된 비밀번호 관리자 로그인 화면" loading="lazy">
     <figcaption>Figure 2-2: Password manager logins in a browser popup page and an application window</figcaption>
   </figure>
 </div>
@@ -112,8 +112,8 @@ Figure 2는 잠금 해제 화면이 브라우저의 새 페이지나 별도 창�
 
 이 공격에서 웹사이트는 실제 확장 프로그램의 화면을 제어하지 않는다. 사용자가 보는 페이지 안에 비슷한 화면을 표시한다. **비밀번호 관리자의 암호화가 깨진 것이 아니라, 화면의 출처를 혼동하게 만드는 피싱**이다. 논문은 Bitwarden, 1Password, LastPass, Dashlane을 대상으로 살펴봤다.
 
-<figure>
-  <img src="assets/img/posts/password_manager_Explanation_5.png" alt="" loading="lazy">
+<figure class="post-figure">
+  <img src="/assets/img/posts/password_manager_Explanation_5.png" alt="1Password의 가짜 팝업과 실제 팝업 비교" loading="lazy">
   <figcaption>Figure 3: Forged and real extension popups for 1Password</figcaption>
 </figure>
 
@@ -155,8 +155,8 @@ Figure 3의 가짜 화면과 진짜 화면을 비교하면 차이가 아예 없�
 | Dashlane | 20/34명 | 58.82% |
 | 전체 | **140/448명** | **31.25%** |
 
-<figure>
-  <img src="assets/img/posts/password_manager_Explanation_6.png" alt="" loading="lazy">
+<figure class="post-figure">
+  <img src="/assets/img/posts/password_manager_Explanation_6.png" alt="비밀번호 관리자별 피싱 실험 결과를 정리한 Table 2" loading="lazy">
   <figcaption>Table 2: Performance of participants that used a supported password manager</figcaption>
 </figure>
 
