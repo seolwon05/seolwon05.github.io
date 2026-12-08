@@ -85,13 +85,12 @@ Figure 1은 입력칸 주변 아이콘, 브라우저 확장 프로그램 팝업 
 <div class="post-image-pair">
   <figure>
     <img src="/assets/img/posts/password_manager_Explanation_3.png" alt="브라우저 팝업 페이지에 표시된 비밀번호 관리자 로그인 화면" loading="lazy">
-    <figcaption>Figure 2-1: Password manager logins in a browser popup page and an application window</figcaption>
   </figure>
   <figure>
     <img src="/assets/img/posts/password_manager_Explanation_4.png" alt="별도 애플리케이션 창에 표시된 비밀번호 관리자 로그인 화면" loading="lazy">
-    <figcaption>Figure 2-2: Password manager logins in a browser popup page and an application window</figcaption>
   </figure>
 </div>
+<p class="post-image-pair-caption">Figure 2: Password manager logins in a browser popup page and an application window</p>
 
 Figure 2는 잠금 해제 화면이 브라우저의 새 페이지나 별도 창으로 나타나는 경우다. 화면이 나타나는 위치가 제품마다 다르다는 점을 보여준다.
 
@@ -112,10 +111,12 @@ Figure 2는 잠금 해제 화면이 브라우저의 새 페이지나 별도 창�
 
 이 공격에서 웹사이트는 실제 확장 프로그램의 화면을 제어하지 않는다. 사용자가 보는 페이지 안에 비슷한 화면을 표시한다. **비밀번호 관리자의 암호화가 깨진 것이 아니라, 화면의 출처를 혼동하게 만드는 피싱**이다. 논문은 Bitwarden, 1Password, LastPass, Dashlane을 대상으로 살펴봤다.
 
-<figure class="post-figure">
-  <img src="/assets/img/posts/password_manager_Explanation_5.png" alt="1Password의 가짜 팝업과 실제 팝업 비교" loading="lazy">
-  <figcaption>Figure 3: Forged and real extension popups for 1Password</figcaption>
-</figure>
+<div class="post-image-pair">
+  <figure>
+    <img src="/assets/img/posts/password_manager_Explanation_5.png" alt="1Password의 가짜 팝업과 실제 팝업 비교" loading="lazy">
+  </figure>
+</div>
+<p class="post-image-pair-caption">Figure 3: Forged and real extension popups for 1Password</p>
 
 Figure 3의 가짜 화면과 진짜 화면을 비교하면 차이가 아예 없는 것은 아니다. 가짜 화면에는 사용자 프로필 사진이 없고, 브라우저 윗부분과 겹치는 방식도 다르다. 그런데 실제 사용자가 이런 차이를 보고 입력을 멈추는지는 별도의 문제다.
 
@@ -155,16 +156,18 @@ Figure 3의 가짜 화면과 진짜 화면을 비교하면 차이가 아예 없�
 | Dashlane | 20/34명 | 58.82% |
 | 전체 | **140/448명** | **31.25%** |
 
-<figure class="post-figure">
-  <img src="/assets/img/posts/password_manager_Explanation_6.png" alt="비밀번호 관리자별 피싱 실험 결과를 정리한 Table 2" loading="lazy">
-  <figcaption>Table 2: Performance of participants that used a supported password manager</figcaption>
-</figure>
+<div class="post-image-pair">
+  <figure>
+    <img src="/assets/img/posts/password_manager_Explanation_6.png" alt="비밀번호 관리자별 피싱 실험 결과를 정리한 Table 2" loading="lazy">
+  </figure>
+</div>
+<p class="post-image-pair-caption">Table 2: Performance of participants that used a supported password manager</p>
 
 Table 2에는 마스터 비밀번호를 입력한 경우와 대학 통합 로그인 비밀번호를 입력한 경우가 함께 나온다. 위의 표는 그중 마스터 비밀번호 입력 결과만 추려 정리한 것이다.
 
 이 표만 보고 특정 제품이 본질적으로 더 안전하거나 위험하다고 결론 내리기는 어렵다. 집단 크기와 실험 화면, 평소 사용 습관이 달랐다. 특히 LastPass 이용자는 마스터 비밀번호보다 대학 로그인 비밀번호를 직접 입력하는 경우가 많았다. 연구진도 **로그인하려는 서비스의 선택**이 공격 성공률에 영향을 준다고 해석한다.
 
-외형이 조금 달라도 안전하다고 볼 수는 없었다. 모방 UI에서 이상한 점을 언급한 설문 응답자 37명 중 27명은 마스터 비밀번호를 입력했다. 이상함을 *눈치챘는가*와 그 때문에 *입력을 멈췄는가*는 다른 문제라는 점이 인상적이었다.
+외형이 조금 달라도 안전하다고 볼 수는 없었다. 모방 UI에서 이상한 점을 언급한 설문 응답자 37명 중 27명은 마스터 비밀번호를 입력했다. 이상함을 **눈치챘는가**와 그 때문에 **입력을 멈췄는가**는 다른 문제라는 점이 인상적이었다.
 
 <br>
 
