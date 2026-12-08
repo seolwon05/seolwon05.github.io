@@ -111,11 +111,8 @@ Figure 2는 잠금 해제 화면이 브라우저의 새 페이지나 별도 창�
 
 이 공격에서 웹사이트는 실제 확장 프로그램의 화면을 제어하지 않는다. 사용자가 보는 페이지 안에 비슷한 화면을 표시한다. **비밀번호 관리자의 암호화가 깨진 것이 아니라, 화면의 출처를 혼동하게 만드는 피싱**이다. 논문은 Bitwarden, 1Password, LastPass, Dashlane을 대상으로 살펴봤다.
 
-<div class="post-image-pair">
-  <figure>
-    <img src="/assets/img/posts/password_manager_Explanation_5.png" alt="1Password의 가짜 팝업과 실제 팝업 비교" loading="lazy">
-  </figure>
-</div>
+![1Password의 가짜 팝업과 실제 팝업 비교](/assets/img/posts/password_manager_Explanation_5.png)
+
 <p class="post-image-pair-caption">Figure 3: Forged and real extension popups for 1Password</p>
 
 Figure 3의 가짜 화면과 진짜 화면을 비교하면 차이가 아예 없는 것은 아니다. 가짜 화면에는 사용자 프로필 사진이 없고, 브라우저 윗부분과 겹치는 방식도 다르다. 그런데 실제 사용자가 이런 차이를 보고 입력을 멈추는지는 별도의 문제다.
@@ -156,11 +153,8 @@ Figure 3의 가짜 화면과 진짜 화면을 비교하면 차이가 아예 없�
 | Dashlane | 20/34명 | 58.82% |
 | 전체 | **140/448명** | **31.25%** |
 
-<div class="post-image-pair">
-  <figure>
-    <img src="/assets/img/posts/password_manager_Explanation_6.png" alt="비밀번호 관리자별 피싱 실험 결과를 정리한 Table 2" loading="lazy">
-  </figure>
-</div>
+![비밀번호 관리자별 피싱 실험 결과를 정리한 Table 2](/assets/img/posts/password_manager_Explanation_6.png)
+
 <p class="post-image-pair-caption">Table 2: Performance of participants that used a supported password manager</p>
 
 Table 2에는 마스터 비밀번호를 입력한 경우와 대학 통합 로그인 비밀번호를 입력한 경우가 함께 나온다. 위의 표는 그중 마스터 비밀번호 입력 결과만 추려 정리한 것이다.
